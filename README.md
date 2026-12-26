@@ -88,11 +88,6 @@ python scripts/package_addon.py <你的工程目录> [输出.zip]
 - `preflight_check.py`：329 个文件、172 个 JSON、46 个 Python 脚本全部通过。
 - `package_addon.py`：生成 359 个条目，包含空的 `entities/` 目录，无中文 / 特殊符号路径。
 
-## 官方参考资料
-
-- 资源上传规则：<https://mc.163.com/dev/mcmanual/mc-dev/mcguide/35-上架与入驻/课程11-我的世界中国版资源上传规则.html>
-- 打包错误信息汇整：<https://mc.163.com/dev/mcmanual/mc-dev/mcguide/50-常见问题答疑/60-我的世界中国版打包错误信息汇整.html>
-
 ## 说明
 
 参考模组《更好的附魔》用于展示网易 PE Add-on 的实际写法，不是通用 SDK 封装。网易 ModSDK 接口可能随版本变化，遇到不一致时请以官方最新文档和实机日志为准。
