@@ -1,0 +1,19 @@
+{
+    "format_version": [
+        1,
+        1,
+        0
+    ],
+    "mymod:high_enchanting_table": {
+        "netease_model": "mymod:high_enchanting_table_model",
+        "sound": "stone",
+        "client_entity": {
+            "identifier": "mymod:het_table_entity",
+            "hand_model_use_client_entity": false
+        }
+    },
+    "mymod:lightning_creeper_model": {
+        "netease_model": "mymod:lightning_creeper_model_model",
+        "sound": "stone"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "behavior_pack",
+        "uuid": "783c64dd-286b-42cf-8211-78498f578e54",
+        "version": [
+            0,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "b1c1c20f-8f8a-496c-8b56-33093709f7fa",
+            "version": [
+                0,
+                0,
+                1
+            ]
+        }
+    ]
+}

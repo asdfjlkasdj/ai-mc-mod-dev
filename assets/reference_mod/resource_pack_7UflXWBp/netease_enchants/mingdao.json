@@ -1,0 +1,23 @@
+{
+    "netease:enchant": {
+        "identifier": "mingdao:last_stand",
+        "description": "enchantment.mingdao.last_stand",
+        "primary_slots": [
+            "armor_head",
+            "armor_torso",
+            "armor_legs",
+            "armor_feet"
+        ],
+        "cost": [
+            10,
+            20,
+            30
+        ],
+        "frequency": "very_rare",
+        "is_treasure_only": true,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 3
+    }
+}

@@ -1,0 +1,114 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "triple_bow:bow": {
+            "textures": "textures/items/triple_bow"
+        },
+        "triple_bow:bow_frame": {
+            "textures": [
+                "textures/items/triple_bow_pulling_0",
+                "textures/items/triple_bow_pulling_1",
+                "textures/items/triple_bow_pulling_2"
+            ]
+        },
+        "metal_bow:iron_bow": {
+            "textures": "textures/items/iron_bow"
+        },
+        "metal_bow:iron_bow_frame": {
+            "textures": [
+                "textures/items/iron_bow_pulling_0",
+                "textures/items/iron_bow_pulling_1",
+                "textures/items/iron_bow_pulling_2"
+            ]
+        },
+        "metal_bow:gold_bow": {
+            "textures": "textures/items/gold_bow"
+        },
+        "metal_bow:gold_bow_frame": {
+            "textures": [
+                "textures/items/gold_bow_pulling_0",
+                "textures/items/gold_bow_pulling_1",
+                "textures/items/gold_bow_pulling_2"
+            ]
+        },
+        "metal_bow:diamond_bow": {
+            "textures": "textures/items/diamond_bow"
+        },
+        "metal_bow:diamond_bow_frame": {
+            "textures": [
+                "textures/items/diamond_bow_pulling_0",
+                "textures/items/diamond_bow_pulling_1",
+                "textures/items/diamond_bow_pulling_2"
+            ]
+        },
+        "metal_bow:obsidian_bow": {
+            "textures": "textures/items/obsidian_bow"
+        },
+        "metal_bow:obsidian_bow_frame": {
+            "textures": [
+                "textures/items/obsidian_bow_pulling_0",
+                "textures/items/obsidian_bow_pulling_1",
+                "textures/items/obsidian_bow_pulling_2"
+            ]
+        },
+        "metal_crossbow:iron_crossbow": {
+            "textures": "textures/items/iron_crossbow"
+        },
+        "metal_crossbow:iron_crossbow_frame": {
+            "textures": [
+                "textures/items/iron_crossbow_pulling_0",
+                "textures/items/iron_crossbow_pulling_1",
+                "textures/items/iron_crossbow_pulling_2"
+            ]
+        },
+        "metal_crossbow:gold_crossbow": {
+            "textures": "textures/items/gold_crossbow"
+        },
+        "metal_crossbow:gold_crossbow_frame": {
+            "textures": [
+                "textures/items/gold_crossbow_pulling_0",
+                "textures/items/gold_crossbow_pulling_1",
+                "textures/items/gold_crossbow_pulling_2"
+            ]
+        },
+        "metal_crossbow:diamond_crossbow": {
+            "textures": "textures/items/diamond_crossbow"
+        },
+        "metal_crossbow:diamond_crossbow_frame": {
+            "textures": [
+                "textures/items/diamond_crossbow_pulling_0",
+                "textures/items/diamond_crossbow_pulling_1",
+                "textures/items/diamond_crossbow_pulling_2"
+            ]
+        },
+        "metal_crossbow:netherite_crossbow": {
+            "textures": "textures/items/netherite_crossbow"
+        },
+        "metal_crossbow:netherite_crossbow_frame": {
+            "textures": [
+                "textures/items/netherite_crossbow_pulling_0",
+                "textures/items/netherite_crossbow_pulling_1",
+                "textures/items/netherite_crossbow_pulling_2"
+            ]
+        },
+        "metal_crossbow:iron_crossbow_charged": {
+            "textures": "textures/items/iron_crossbow_charged"
+        },
+        "metal_crossbow:gold_crossbow_charged": {
+            "textures": "textures/items/gold_crossbow_charged"
+        },
+        "metal_crossbow:diamond_crossbow_charged": {
+            "textures": "textures/items/diamond_crossbow_charged"
+        },
+        "metal_crossbow:netherite_crossbow_charged": {
+            "textures": "textures/items/netherite_crossbow_charged"
+        },
+        "xpbook:experience_book": {
+            "textures": "textures/items/xp_book"
+        },
+        "mymod:enchant_guide_book": {
+            "textures": "textures/items/enchant_guide_book"
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "mymod:enchant_guide_book",
+            "register_to_create_menu": true,
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": "mymod:enchant_guide_book",
+            "minecraft:hand_equipped": true,
+            "minecraft:interact_button": "打开图鉴",
+            "netease:customtips": {
+                "value": "§d更好的附魔\n§7右键打开：查看全部附魔、武器与特殊道具\n§7手机端点右侧交互按钮打开"
+            }
+        }
+    }
+}

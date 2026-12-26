@@ -1,0 +1,23 @@
+{
+    "netease:enchant": {
+        "identifier": "luckymine:lucky_mine",
+        "description": "enchantment.luckymine.lucky_mine",
+        "primary_slots": [
+            "pickaxe"
+        ],
+        "cost": [
+            5
+        ],
+        "frequency": "uncommon",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1,
+        "incompatible": [
+            "chainmine:chain_mining",
+            "silk_touch",
+            "harvest:xp_harvest"
+        ]
+    }
+}

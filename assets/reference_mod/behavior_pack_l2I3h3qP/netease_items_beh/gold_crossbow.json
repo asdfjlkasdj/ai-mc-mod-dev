@@ -1,0 +1,53 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "metal_crossbow:gold_crossbow",
+      "custom_item_type": "ranged_weapon",
+      "register_to_create_menu": true,
+      "category": "Equipment"
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:enchantable": {
+        "slot": "crossbow",
+        "value": 15
+      },
+      "minecraft:use_duration": 72000,
+      "minecraft:use_animation": "crossbow",
+      "minecraft:max_damage": 256,
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "minecraft:gold_ingot"
+            ],
+            "repair_amount": 160
+          }
+        ]
+      },
+      "netease:render_offsets": {
+        "controller_position_adjust": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "controller_rotation_adjust": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "controller_scale": 1.0
+      },
+      "netease:customtips": {
+        "value": "§9武器"
+      },
+      "netease:frame_animation": {
+        "frame_count": 3,
+        "texture_name": "metal_crossbow:gold_crossbow_frame",
+        "animate_in_toolbar": false
+      }
+    }
+  }
+}

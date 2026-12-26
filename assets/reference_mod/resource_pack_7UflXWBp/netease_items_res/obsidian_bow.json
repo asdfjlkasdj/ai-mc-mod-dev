@@ -1,0 +1,17 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "metal_bow:obsidian_bow",
+            "category": "Equipment"
+        },
+        "components": {
+            "minecraft:icon": "metal_bow:obsidian_bow",
+            "netease:frame_animation": {
+                "frame_count": 3,
+                "texture_name": "metal_bow:obsidian_bow_frame",
+                "animate_in_toolbar": true
+            }
+        }
+    }
+}

@@ -1,0 +1,211 @@
+{
+    "main": {
+        "type": "screen",
+        "controls": [
+            {
+                "crosshairRoot": {
+                    "type": "panel",
+                    "anchor_from": "center",
+                    "anchor_to": "center",
+                    "offset": [
+                        0,
+                        0
+                    ],
+                    "size": [
+                        0,
+                        0
+                    ],
+                    "layer": 72,
+                    "visible": false,
+                    "controls": [
+                        {
+                            "up_bg": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    -4
+                                ],
+                                "size": [
+                                    3,
+                                    6
+                                ],
+                                "layer": 0,
+                                "color": [
+                                    0.0,
+                                    0.0,
+                                    0.0,
+                                    0.6
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        },
+                        {
+                            "down_bg": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    4
+                                ],
+                                "size": [
+                                    3,
+                                    6
+                                ],
+                                "layer": 0,
+                                "color": [
+                                    0.0,
+                                    0.0,
+                                    0.0,
+                                    0.6
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        },
+                        {
+                            "left_bg": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    -4,
+                                    0
+                                ],
+                                "size": [
+                                    6,
+                                    3
+                                ],
+                                "layer": 0,
+                                "color": [
+                                    0.0,
+                                    0.0,
+                                    0.0,
+                                    0.6
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        },
+                        {
+                            "right_bg": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    4,
+                                    0
+                                ],
+                                "size": [
+                                    6,
+                                    3
+                                ],
+                                "layer": 0,
+                                "color": [
+                                    0.0,
+                                    0.0,
+                                    0.0,
+                                    0.6
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        },
+                        {
+                            "up": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    -4
+                                ],
+                                "size": [
+                                    1,
+                                    4
+                                ],
+                                "layer": 1,
+                                "color": [
+                                    1.0,
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        },
+                        {
+                            "down": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    4
+                                ],
+                                "size": [
+                                    1,
+                                    4
+                                ],
+                                "layer": 1,
+                                "color": [
+                                    1.0,
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        },
+                        {
+                            "left": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    -4,
+                                    0
+                                ],
+                                "size": [
+                                    4,
+                                    1
+                                ],
+                                "layer": 1,
+                                "color": [
+                                    1.0,
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        },
+                        {
+                            "right": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    4,
+                                    0
+                                ],
+                                "size": [
+                                    4,
+                                    1
+                                ],
+                                "layer": 1,
+                                "color": [
+                                    1.0,
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                ],
+                                "texture": "textures/ui/White"
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "namespace": "crosshairHud"
+}

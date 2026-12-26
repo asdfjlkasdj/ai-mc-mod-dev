@@ -1,0 +1,53 @@
+{
+    "resource_pack_name": "better_enchant",
+    "texture_name": "atlas.terrain",
+    "padding": 8,
+    "num_mip_levels": 4,
+    "texture_data": {
+        "high_enchanting_table_top": {
+            "textures": "textures/blocks/high_enchanting_table_top"
+        },
+        "high_enchanting_table_side": {
+            "textures": "textures/blocks/high_enchanting_table_side"
+        },
+        "high_enchanting_table_bottom": {
+            "textures": "textures/blocks/high_enchanting_table_bottom"
+        },
+        "high_enchanting_table_book_cover": {
+            "textures": "textures/blocks/high_enchanting_table_book_cover"
+        },
+        "high_enchanting_table_book_pages": {
+            "textures": "textures/blocks/high_enchanting_table_book_pages"
+        },
+        "high_enchanting_table_crystal": {
+            "textures": "textures/blocks/high_enchanting_table_crystal"
+        },
+        "high_enchanting_table_pillar": {
+            "textures": "textures/blocks/high_enchanting_table_pillar"
+        },
+        "high_enchanting_table_base": {
+            "textures": "textures/blocks/high_enchanting_table_base"
+        },
+        "lightning_creeper_model_item": {
+            "textures": "textures/blocks/lightning_creeper_model_item"
+        },
+        "lightning_creeper_model_front": {
+            "textures": "textures/blocks/lightning_creeper_model_front"
+        },
+        "lightning_creeper_model_back": {
+            "textures": "textures/blocks/lightning_creeper_model_back"
+        },
+        "lightning_creeper_model_right": {
+            "textures": "textures/blocks/lightning_creeper_model_right"
+        },
+        "lightning_creeper_model_left": {
+            "textures": "textures/blocks/lightning_creeper_model_left"
+        },
+        "lightning_creeper_model_top": {
+            "textures": "textures/blocks/lightning_creeper_model_top"
+        },
+        "lightning_creeper_model_bottom": {
+            "textures": "textures/blocks/lightning_creeper_model_bottom"
+        }
+    }
+}

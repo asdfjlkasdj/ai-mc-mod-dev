@@ -1,0 +1,475 @@
+{
+    "main": {
+        "type": "screen",
+        "controls": [
+            {
+                "dmgRoot": {
+                    "type": "panel",
+                    "anchor_from": "center",
+                    "anchor_to": "center",
+                    "offset": [
+                        0,
+                        0
+                    ],
+                    "size": [
+                        0,
+                        0
+                    ],
+                    "layer": 74,
+                    "visible": true,
+                    "controls": [
+                        {
+                            "d0": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d1": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d2": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    1.0,
+                                    1.0,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d3": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.92,
+                                    0.34,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d4": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.92,
+                                    0.34,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d5": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.92,
+                                    0.34,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d6": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.62,
+                                    0.18,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d7": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.62,
+                                    0.18,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d8": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.62,
+                                    0.18,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d9": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.3,
+                                    0.26,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d10": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.3,
+                                    0.26,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d11": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    150,
+                                    30
+                                ],
+                                "layer": 75,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.3,
+                                    0.26,
+                                    1.0
+                                ],
+                                "font_scale_factor": 1.8,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d12": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    220,
+                                    40
+                                ],
+                                "layer": 76,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.84,
+                                    0.16,
+                                    1.0
+                                ],
+                                "font_scale_factor": 2.3,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d13": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    220,
+                                    40
+                                ],
+                                "layer": 76,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.84,
+                                    0.16,
+                                    1.0
+                                ],
+                                "font_scale_factor": 2.3,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d14": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    220,
+                                    40
+                                ],
+                                "layer": 76,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.84,
+                                    0.16,
+                                    1.0
+                                ],
+                                "font_scale_factor": 2.3,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        },
+                        {
+                            "d15": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    220,
+                                    40
+                                ],
+                                "layer": 76,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.84,
+                                    0.16,
+                                    1.0
+                                ],
+                                "font_scale_factor": 2.3,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "",
+                                "text_alignment": "center"
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "namespace": "damageHud"
+}

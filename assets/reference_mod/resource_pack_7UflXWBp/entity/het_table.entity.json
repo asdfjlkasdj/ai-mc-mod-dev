@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mymod:het_table_entity",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/het_table_atlas"
+      },
+      "geometry": {
+        "default": "geometry.het_table"
+      },
+      "render_controllers": [
+        "controller.render.het_table"
+      ],
+      "scripts": {
+        "initialize": [
+          "variable.het_open = 0.0;"
+        ],
+        "animate": [
+          "book"
+        ]
+      },
+      "animations": {
+        "book_closed": "animation.het_table.book_closed",
+        "book_open": "animation.het_table.book_open",
+        "book": "controller.animation.het_table.book"
+      }
+    }
+  }
+}

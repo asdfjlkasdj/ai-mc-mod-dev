@@ -1,0 +1,23 @@
+{
+    "netease:enchant": {
+        "identifier": "quickdraw:bow_power",
+        "description": "enchantment.quickdraw.power",
+        "primary_slots": [
+            "bow",
+            "crossbow"
+        ],
+        "cost": [
+            1,
+            6,
+            9,
+            12,
+            15
+        ],
+        "frequency": "common",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 5
+    }
+}

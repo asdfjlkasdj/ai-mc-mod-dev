@@ -1,0 +1,18 @@
+{
+    "netease:enchant": {
+        "identifier": "endure:night_vision",
+        "description": "enchantment.endure.night_vision",
+        "primary_slots": [
+            "armor_head"
+        ],
+        "cost": [
+            8
+        ],
+        "frequency": "rare",
+        "is_treasure_only": true,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1
+    }
+}

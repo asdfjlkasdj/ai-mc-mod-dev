@@ -1,0 +1,18 @@
+{
+    "netease:enchant": {
+        "identifier": "lavawalker:lava_walker",
+        "description": "enchantment.lavawalker.lava_walker",
+        "primary_slots": [
+            "armor_feet"
+        ],
+        "cost": [
+            5
+        ],
+        "frequency": "uncommon",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1
+    }
+}

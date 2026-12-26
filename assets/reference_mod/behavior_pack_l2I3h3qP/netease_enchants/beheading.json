@@ -1,0 +1,24 @@
+{
+    "netease:enchant": {
+        "identifier": "beheading:beheading",
+        "description": "enchantment.beheading.beheading",
+        "primary_slots": [
+            "axe",
+            "spear"
+        ],
+        "cost": [
+            10,
+            20,
+            30
+        ],
+        "frequency": "very_rare",
+        "is_treasure_only": true,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 3,
+        "incompatible": [
+            "looting"
+        ]
+    }
+}

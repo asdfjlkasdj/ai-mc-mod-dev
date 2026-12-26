@@ -1,0 +1,93 @@
+{
+  "animations": {
+    "animation.better_enchant.tp_bow_equipped": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "rotation": [
+            "-90.0 + query.target_x_rotation - query.is_sneaking * 15.0 - this",
+            "27.5 + query.target_y_rotation",
+            0.0
+          ]
+        },
+        "rightarm": {
+          "rotation": [
+            "-90.0 + query.target_x_rotation - query.is_sneaking * 15.0 - this",
+            "-5.0 + query.target_y_rotation",
+            0.0
+          ]
+        },
+        "rightitem": {
+          "rotation": [
+            0.0,
+            -10.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "animation.better_enchant.bow_and_arrow": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "rotation": [
+            "query.target_x_rotation - 90.0 - math.sin(query.life_time * 76.8) * 2.865 - this",
+            "query.target_y_rotation + 28.65",
+            "-(math.cos(query.life_time * 103.2) * 2.865) - 2.865"
+          ]
+        },
+        "rightarm": {
+          "rotation": [
+            "query.target_x_rotation - 90.0 + math.sin(query.life_time * 76.8) * 2.865 - this",
+            "query.target_y_rotation - 5.73",
+            "(math.cos(query.life_time * 103.2) * 2.865) + 2.865"
+          ]
+        }
+      }
+    },
+    "animation.better_enchant.tp_crossbow_equipped": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "position": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "rotation": [
+            "-this - 65.0 - (1.0 - variable.item_use_normalized) * 5.0",
+            "-this + (1.0 - variable.item_use_normalized) * 30.0",
+            "-this + 20.0 + (1.0 - variable.item_use_normalized) * 10.0"
+          ]
+        },
+        "rightarm": {
+          "rotation": [
+            "- 60.0 - this",
+            "- 45.0 - this",
+            "- 2.5 - this"
+          ]
+        }
+      }
+    },
+    "animation.better_enchant.crossbow_hold": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "rotation": [
+            "query.is_swimming ? 0.0 : -93.0 + query.target_x_rotation - query.is_sneaking * 27.0 -this",
+            "query.is_swimming ? 0.0 : 42.0 + math.clamp(query.target_y_rotation, -45.0, 5.0) -this",
+            "query.is_sneaking * -15.0"
+          ]
+        },
+        "rightarm": {
+          "rotation": [
+            "query.is_swimming ? 0.0 : -93.0 + query.target_x_rotation - query.is_sneaking * 27.0 -this",
+            "query.is_swimming ? 0.0 : math.clamp(query.target_y_rotation, -60.0, 45.0) -this",
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "format_version": "1.8.0"
+}

@@ -1,0 +1,21 @@
+{
+    "netease:enchant": {
+        "identifier": "quickdraw:bow_unbreaking",
+        "description": "enchantment.quickdraw.unbreaking",
+        "primary_slots": [
+            "bow",
+            "crossbow"
+        ],
+        "cost": [
+            3,
+            6,
+            9
+        ],
+        "frequency": "common",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 3
+    }
+}

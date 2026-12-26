@@ -1,0 +1,19 @@
+{
+    "netease:enchant": {
+        "identifier": "autosmelt:auto_smelt",
+        "description": "enchantment.autosmelt.auto_smelt",
+        "primary_slots": [
+            "axe",
+            "pickaxe"
+        ],
+        "cost": [
+            5
+        ],
+        "frequency": "uncommon",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1
+    }
+}

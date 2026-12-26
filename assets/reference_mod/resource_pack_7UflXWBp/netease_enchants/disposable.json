@@ -1,0 +1,21 @@
+{
+    "netease:enchant": {
+        "identifier": "disposable:disposable",
+        "description": "enchantment.disposable.disposable",
+        "primary_slots": [
+            "spear"
+        ],
+        "cost": [
+            5
+        ],
+        "frequency": "rare",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1,
+        "incompatible": [
+            "riptide"
+        ]
+    }
+}

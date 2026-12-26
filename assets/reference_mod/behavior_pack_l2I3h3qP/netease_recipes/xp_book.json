@@ -1,0 +1,28 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "xpbook:experience_book_recipe"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            " E ",
+            "EBE",
+            " E "
+        ],
+        "key": {
+            "E": {
+                "item": "minecraft:ender_pearl"
+            },
+            "B": {
+                "item": "minecraft:book"
+            }
+        },
+        "result": {
+            "item": "xpbook:experience_book",
+            "count": 1
+        }
+    }
+}

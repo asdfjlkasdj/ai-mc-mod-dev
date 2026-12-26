@@ -1,0 +1,9 @@
+{
+    "ui_defs": [
+        "ui/carnival_hud.json",
+        "ui/crosshair_hud.json",
+        "ui/damage_hud.json",
+        "ui/enchant_guide_book.json",
+        "ui/enchant_guide_detail.json"
+    ]
+}

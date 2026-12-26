@@ -1,0 +1,20 @@
+{
+    "netease:enchant": {
+        "identifier": "quickdraw:bow_punch",
+        "description": "enchantment.quickdraw.punch",
+        "primary_slots": [
+            "bow",
+            "crossbow"
+        ],
+        "cost": [
+            4,
+            8
+        ],
+        "frequency": "rare",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 2
+    }
+}

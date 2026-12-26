@@ -1,0 +1,21 @@
+{
+    "netease:enchant": {
+        "identifier": "thunder:thunder_strike",
+        "description": "enchantment.thunder.thunder_strike",
+        "primary_slots": [
+            "spear"
+        ],
+        "cost": [
+            5
+        ],
+        "frequency": "rare",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1,
+        "incompatible": [
+            "channeling"
+        ]
+    }
+}

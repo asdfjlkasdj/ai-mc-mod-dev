@@ -1,0 +1,22 @@
+{
+    "netease:enchant": {
+        "identifier": "wisdom:wisdom",
+        "description": "enchantment.wisdom.wisdom",
+        "primary_slots": [
+            "axe",
+            "bow",
+            "sword"
+        ],
+        "cost": [
+            10,
+            20,
+            30
+        ],
+        "frequency": "rare",
+        "is_treasure_only": true,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 3
+    }
+}

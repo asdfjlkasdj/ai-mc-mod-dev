@@ -1,0 +1,17 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "triple_bow:bow",
+            "category": "Equipment"
+        },
+        "components": {
+            "minecraft:icon": "triple_bow:bow",
+            "netease:frame_animation": {
+                "frame_count": 3,
+                "texture_name": "triple_bow:bow_frame",
+                "animate_in_toolbar": true
+            }
+        }
+    }
+}

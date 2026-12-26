@@ -1,0 +1,20 @@
+{
+    "netease:enchant": {
+        "identifier": "quickdraw:quick_draw",
+        "description": "enchantment.quickdraw.quick_draw",
+        "primary_slots": [
+            "bow"
+        ],
+        "cost": [
+            3,
+            6,
+            9
+        ],
+        "frequency": "rare",
+        "is_treasure_only": true,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 3
+    }
+}

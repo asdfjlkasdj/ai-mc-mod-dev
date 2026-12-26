@@ -1,0 +1,19 @@
+{
+    "netease:enchant": {
+        "identifier": "quickdraw:bow_flame",
+        "description": "enchantment.quickdraw.flame",
+        "primary_slots": [
+            "bow",
+            "crossbow"
+        ],
+        "cost": [
+            6
+        ],
+        "frequency": "rare",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1
+    }
+}

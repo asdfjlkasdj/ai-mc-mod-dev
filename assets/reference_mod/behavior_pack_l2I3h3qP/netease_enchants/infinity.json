@@ -1,0 +1,22 @@
+{
+    "netease:enchant": {
+        "identifier": "quickdraw:infinity",
+        "description": "enchantment.quickdraw.infinity",
+        "primary_slots": [
+            "bow",
+            "crossbow"
+        ],
+        "cost": [
+            8
+        ],
+        "frequency": "very_rare",
+        "is_treasure_only": true,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1,
+        "incompatible": [
+            "infinity"
+        ]
+    }
+}

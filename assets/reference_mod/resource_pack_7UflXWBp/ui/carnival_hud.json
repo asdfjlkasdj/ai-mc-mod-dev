@@ -1,0 +1,109 @@
+{
+    "main": {
+        "type": "screen",
+        "controls": [
+            {
+                "carnivalRoot": {
+                    "type": "panel",
+                    "anchor_from": "center",
+                    "anchor_to": "center",
+                    "offset": [
+                        0,
+                        0
+                    ],
+                    "size": [
+                        0,
+                        0
+                    ],
+                    "layer": 80,
+                    "visible": true,
+                    "controls": [
+                        {
+                            "banner": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    280,
+                                    75
+                                ],
+                                "layer": 1,
+                                "visible": false,
+                                "texture": "textures/ui/carnival_night_banner"
+                            }
+                        },
+                        {
+                            "pastureBanner": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    280,
+                                    75
+                                ],
+                                "layer": 1,
+                                "visible": false,
+                                "texture": "textures/ui/pasture_night_banner"
+                            }
+                        },
+                        {
+                            "harvestBanner": {
+                                "type": "image",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    0
+                                ],
+                                "size": [
+                                    280,
+                                    75
+                                ],
+                                "layer": 1,
+                                "visible": false,
+                                "texture": "textures/ui/harvest_night_banner"
+                            }
+                        },
+                        {
+                            "sleepTip": {
+                                "type": "label",
+                                "anchor_from": "center",
+                                "anchor_to": "center",
+                                "offset": [
+                                    0,
+                                    58
+                                ],
+                                "size": [
+                                    300,
+                                    20
+                                ],
+                                "layer": 2,
+                                "visible": false,
+                                "color": [
+                                    1.0,
+                                    0.16,
+                                    0.16,
+                                    1.0
+                                ],
+                                "font_scale_factor": 0.85,
+                                "font_size": "normal",
+                                "shadow": true,
+                                "text": "狂欢之夜：现在不能睡觉！",
+                                "text_alignment": "center"
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "namespace": "carnivalHud"
+}

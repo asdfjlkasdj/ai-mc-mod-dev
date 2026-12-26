@@ -1,0 +1,33 @@
+{
+    "netease:enchant": {
+        "identifier": "endure:brittle",
+        "description": "enchantment.endure.brittle",
+        "primary_slots": [
+            "armor_head",
+            "armor_torso",
+            "armor_legs",
+            "armor_feet",
+            "sword",
+            "pickaxe",
+            "axe",
+            "shovel",
+            "hoe",
+            "bow",
+            "crossbow",
+            "shield",
+            "elytra",
+            "shears",
+            "flintsteel",
+            "fishing_rod"
+        ],
+        "cost": [
+            4
+        ],
+        "frequency": "rare",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": true,
+        "max_level": 1
+    }
+}

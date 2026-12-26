@@ -1,0 +1,19 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "xpbook:experience_book",
+            "register_to_create_menu": true,
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "minecraft:icon": "xpbook:experience_book",
+            "minecraft:max_damage": 302,
+            "minecraft:hand_equipped": true,
+            "netease:customtips": {
+                "value": "§a存储经验的书\n§7蹲下 + 右键：存入经验（最多 30 级）\n§7直接右键：取出全部经验\n§7耐久条显示存储进度，取出后归零"
+            }
+        }
+    }
+}

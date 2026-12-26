@@ -1,0 +1,68 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.held_bow.wield": {
+      "loop": true,
+      "bones": {
+        "rightitem": {
+          "position": [
+            "c.is_first_person ? -5.5 : 0.5",
+            "c.is_first_person ? -3.0 : -2.5",
+            "c.is_first_person ? -3.0 : 1.0"
+          ],
+          "rotation": [
+            "c.is_first_person ? 38.0 : 0.0",
+            "c.is_first_person ? -120.0 : 0.0",
+            "c.is_first_person ? -63.0 : 0.0"
+          ]
+        }
+      }
+    },
+    "animation.held_bow.wield_first_person_pull": {
+      "loop": true,
+      "bones": {
+        "rightitem": {
+          "position": [
+            "c.is_first_person ? -1.5 : 0.5",
+            "c.is_first_person ? 2.5 : -2.5",
+            "c.is_first_person ? -4.8 : 1.0"
+          ],
+          "rotation": [
+            "c.is_first_person ? -53.0 : 0.0",
+            "c.is_first_person ? 8.0 : 0.0",
+            "c.is_first_person ? 35.0 : 0.0"
+          ]
+        }
+      }
+    },
+    "animation.held_crossbow.wield": {
+      "loop": true,
+      "bones": {
+        "rightitem": {
+          "position": [
+            "c.is_first_person ? 13.0 : 0.5",
+            "c.is_first_person ? 7.0 : -0.5",
+            "c.is_first_person ? 2.0 : -1.5"
+          ],
+          "rotation": [
+            "c.is_first_person ? -9.0 : 0.0",
+            "c.is_first_person ? 60.0 : -3.0",
+            "c.is_first_person ? -47.0 : 3.25"
+          ]
+        }
+      }
+    },
+    "animation.held_crossbow.wield_first_person_pull": {
+      "loop": true,
+      "bones": {
+        "rightitem": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

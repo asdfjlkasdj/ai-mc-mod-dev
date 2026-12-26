@@ -1,0 +1,18 @@
+{
+    "netease:enchant": {
+        "identifier": "enrich:enrichment",
+        "description": "enchantment.enrich.enrichment",
+        "primary_slots": [
+            "hoe"
+        ],
+        "cost": [
+            4
+        ],
+        "frequency": "common",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": false,
+        "max_level": 1
+    }
+}

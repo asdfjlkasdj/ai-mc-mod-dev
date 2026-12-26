@@ -1,0 +1,22 @@
+{
+    "netease:enchant": {
+        "identifier": "weakness:weakness",
+        "description": "enchantment.weakness.weakness",
+        "primary_slots": [
+            "sword",
+            "axe",
+            "hoe",
+            "bow",
+            "crossbow"
+        ],
+        "cost": [
+            4
+        ],
+        "frequency": "rare",
+        "is_treasure_only": false,
+        "is_discoverable": true,
+        "is_lootable": true,
+        "is_curse": true,
+        "max_level": 1
+    }
+}
